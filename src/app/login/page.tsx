@@ -39,17 +39,17 @@ function LoginForm() {
         {status === "sent" ? (
           <div className="text-center">
             <div className="mb-3 text-4xl">📬</div>
-            <h1 className="text-xl font-bold">Email bhej diya!</h1>
+            <h1 className="text-xl font-bold">Check your inbox!</h1>
             <p className="mt-2 text-sm text-neutral-400">
-              <span className="text-neutral-200">{email}</span> pe magic link bheja hai. Link kholo
-              aur seedha login ho jao.
+              We sent a magic link to <span className="text-neutral-200">{email}</span>. Open it to
+              log in instantly.
             </p>
           </div>
         ) : (
           <>
-            <h1 className="text-xl font-bold">Login / Sign up</h1>
+            <h1 className="text-xl font-bold">Log in / Sign up</h1>
             <p className="mt-1 text-sm text-neutral-400">
-              Email daalo — magic link bhej denge. Password ki zaroorat nahi.
+              Enter your email — we&apos;ll send a magic link. No password needed.
             </p>
             <form onSubmit={handleSubmit} className="mt-5 space-y-3">
               <div>
@@ -67,12 +67,12 @@ function LoginForm() {
                 />
               </div>
               <button type="submit" disabled={status === "sending"} className="btn-primary w-full">
-                {status === "sending" ? "Bhej rahe hain..." : "Magic link bhejo"}
+                {status === "sending" ? "Sending..." : "Send magic link"}
               </button>
               {status === "error" && <p className="text-sm text-red-400">{message}</p>}
             </form>
             <p className="mt-4 text-center text-xs text-neutral-500">
-              Sign up karte hi 2 free credits milte hain 🎁
+              Get 2 free credits the moment you sign up 🎁
             </p>
           </>
         )}

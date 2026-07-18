@@ -15,8 +15,6 @@ import type {
 const LANGUAGES: { value: Language; label: string }[] = [
   { value: "english", label: "English" },
   { value: "hindi", label: "Hindi" },
-  { value: "hinglish", label: "Hinglish" },
-  { value: "gujarati", label: "Gujarati" },
 ];
 const VIDEO_TYPES: VideoType[] = [
   "Tutorial",
@@ -33,7 +31,7 @@ const TONES: Tone[] = ["Energetic", "Calm", "Funny", "Professional"];
 export default function Generator({ initialCredits }: { initialCredits: number }) {
   const [credits, setCredits] = useState(initialCredits);
   const [topic, setTopic] = useState("");
-  const [language, setLanguage] = useState<Language>("hinglish");
+  const [language, setLanguage] = useState<Language>("english");
   const [videoType, setVideoType] = useState<VideoType>("Product Review");
   const [length, setLength] = useState<VideoLength>("5–8 min");
   const [tone, setTone] = useState<Tone>("Energetic");
@@ -88,7 +86,7 @@ export default function Generator({ initialCredits }: { initialCredits: number }
         <div className="grid gap-6 lg:grid-cols-[380px_1fr]">
           {/* Form */}
           <form onSubmit={handleGenerate} className="card h-fit space-y-4">
-            <h1 className="text-xl font-bold">Naya script banao</h1>
+            <h1 className="text-xl font-bold">Create a new script</h1>
 
             <div>
               <label className="label" htmlFor="topic">
@@ -240,10 +238,10 @@ function EmptyState() {
   return (
     <div className="card flex min-h-[300px] flex-col items-center justify-center text-center">
       <div className="mb-3 text-5xl">🎬</div>
-      <h3 className="text-lg font-semibold">Aapka upload kit yahan aayega</h3>
+      <h3 className="text-lg font-semibold">Your upload kit will appear here</h3>
       <p className="mt-2 max-w-sm text-sm text-neutral-400">
-        Topic likho, language chuno, aur Generate dabao. Script, titles, description, tags aur
-        thumbnail text — sab 30 seconds mein.
+        Enter a topic, pick a language, and hit Generate. Script, titles, description, tags and
+        thumbnail text — all in about 30 seconds.
       </p>
     </div>
   );
@@ -259,7 +257,7 @@ function LoadingSkeleton() {
         ))}
       </div>
       <p className="mt-4 text-center text-sm text-neutral-500">
-        AI aapka script likh raha hai… (~15–30s)
+        The AI is writing your script… (~15–30s)
       </p>
     </div>
   );

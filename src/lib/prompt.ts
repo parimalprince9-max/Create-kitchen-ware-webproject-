@@ -6,8 +6,6 @@ export const SYSTEM_PROMPT = `You are an expert YouTube scriptwriter for Indian 
 Language rules:
 - english → natural spoken English
 - hindi → Devanagari script, conversational (bolchaal wali) Hindi, not literary
-- hinglish → Roman script, natural Hindi-English mix the way Indian YouTubers actually speak
-- gujarati → Gujarati script, conversational
 
 Return ONLY valid JSON, no markdown fences:
 {

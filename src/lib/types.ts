@@ -1,4 +1,4 @@
-export type Language = "english" | "hindi" | "hinglish" | "gujarati";
+export type Language = "english" | "hindi";
 export type VideoType =
   | "Tutorial"
   | "Product Review"

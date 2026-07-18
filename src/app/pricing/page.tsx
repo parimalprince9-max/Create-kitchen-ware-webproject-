@@ -32,17 +32,17 @@ export default async function PricingPage() {
               Script<span className="text-brand-500">Kit</span>
             </Link>
             <Link href="/login" className="btn-primary py-2">
-              Start free
+              Start for free
             </Link>
           </div>
         </header>
       )}
 
       <main className="mx-auto max-w-5xl px-4 py-12">
-        <h1 className="text-center text-3xl font-bold sm:text-4xl">Credits khareedo</h1>
+        <h1 className="text-center text-3xl font-bold sm:text-4xl">Buy credits</h1>
         <p className="mx-auto mt-3 max-w-xl text-center text-neutral-400">
-          Har generation = 1 credit. Koi monthly subscription nahi — jitne chahiye utne le lo,
-          expire nahi hote.
+          Each generation = 1 credit. No monthly subscription — buy as many as you need, they never
+          expire.
         </p>
         <div className="mt-10">
           <PricingCards isLoggedIn={!!user} userEmail={user?.email ?? undefined} />

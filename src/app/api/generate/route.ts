@@ -14,7 +14,7 @@ import type {
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
 
-const LANGUAGES: Language[] = ["english", "hindi", "hinglish", "gujarati"];
+const LANGUAGES: Language[] = ["english", "hindi"];
 const VIDEO_TYPES: VideoType[] = [
   "Tutorial",
   "Product Review",

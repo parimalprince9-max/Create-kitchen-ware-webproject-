@@ -12,12 +12,12 @@ export default function HistoryList({ scripts }: { scripts: ScriptRow[] }) {
     return (
       <div className="card flex min-h-[240px] flex-col items-center justify-center text-center">
         <div className="mb-3 text-4xl">🗂️</div>
-        <h3 className="text-lg font-semibold">Abhi tak koi script nahi</h3>
+        <h3 className="text-lg font-semibold">No scripts yet</h3>
         <p className="mt-2 text-sm text-neutral-400">
-          Jo bhi generate karoge wo yahan save ho jaayega.
+          Everything you generate will be saved here.
         </p>
         <Link href="/app" className="btn-primary mt-4">
-          Pehla script banao
+          Create your first script
         </Link>
       </div>
     );

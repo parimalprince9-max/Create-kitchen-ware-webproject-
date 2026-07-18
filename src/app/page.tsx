@@ -4,41 +4,41 @@ import { PLAN_LIST } from "@/lib/plans";
 const STEPS = [
   {
     n: "1",
-    title: "Topic likho",
-    body: "Bas apna video topic, language aur type select karo. Gujarati, Hindi, Hinglish ya English — jo bole waisa hi script.",
+    title: "Enter your topic",
+    body: "Just pick your video topic, language and type. English or Hindi — the script sounds the way real creators actually speak.",
   },
   {
     n: "2",
-    title: "AI script banata hai",
-    body: "Retention-optimised script with hooks, timestamps aur pattern interrupts. 30 seconds mein poora upload kit ready.",
+    title: "AI writes the script",
+    body: "A retention-optimised script with hooks, timestamps and pattern interrupts. Your full upload kit is ready in about 30 seconds.",
   },
   {
     n: "3",
-    title: "Copy karo, upload karo",
-    body: "Titles, description, tags, thumbnail text — sab copy-ready. Seedha YouTube pe paste karo aur live jao.",
+    title: "Copy and upload",
+    body: "Titles, description, tags and thumbnail text — all copy-ready. Paste straight into YouTube and go live.",
   },
 ];
 
 const FAQS = [
   {
-    q: "ChatGPT free hai, ye kyu?",
-    a: "ChatGPT ek blank box hai — aapko perfect prompt likhna aata ho tabhi kaam karta hai. ScriptKit ek trained YouTube scriptwriter hai jo Indian creators ke liye tuned hai: pehle 5 second ka hook, har 30–45 second pe pattern interrupt, open loops, realistic timestamps, aur Hinglish/Gujarati jaise natural tone. Ek hi click mein script + titles + description + tags + thumbnail text — sab structured JSON se ready. Prompt engineering ka jhanjhat nahi.",
+    q: "ChatGPT is free — why use this?",
+    a: "ChatGPT is a blank box: it only works well if you already know how to write the perfect prompt. ScriptKit is a trained YouTube scriptwriter tuned for Indian creators — a hook in the first 5 seconds, a pattern interrupt every 30–45 seconds, open loops, realistic timestamps, and a natural tone in English or Hindi. In a single click you get the script + titles + description + tags + thumbnail text, all neatly structured. No prompt engineering needed.",
   },
   {
-    q: "Kaunsi languages support hoti hain?",
-    a: "English (natural spoken), Hindi (Devanagari, bolchaal wali), Hinglish (Roman script, jaise YouTubers bolte hain), aur Gujarati (conversational). Har language ka apna tone aur flow.",
+    q: "Which languages are supported?",
+    a: "English (natural spoken English) and Hindi (conversational, everyday Devanagari — not literary). Each language has its own tone and flow.",
   },
   {
-    q: "Free mein kitne scripts milte hain?",
-    a: "Sign up karte hi 2 free generations milte hain — koi card nahi chahiye. Pasand aaye toh credit pack le lo, ₹199 se shuru.",
+    q: "How many scripts do I get for free?",
+    a: "You get 2 free generations the moment you sign up — no card required. If you like it, grab a credit pack starting at ₹199.",
   },
   {
-    q: "Credits expire hote hain?",
-    a: "Nahi. Ek baar khareede credits aapke account mein rehte hain jab tak use na karo. One-time payment, koi monthly subscription nahi.",
+    q: "Do credits expire?",
+    a: "No. Once you buy credits they stay in your account until you use them. One-time payment, no monthly subscription.",
   },
   {
-    q: "Kya generated script bilkul ready-to-use hai?",
-    a: "Haan — timestamps, hooks, CTA, SEO description aur 15 tags sab included. Thoda apna personal touch add karo aur upload kar do.",
+    q: "Is the generated script ready to use?",
+    a: "Yes — timestamps, hooks, CTA, SEO description and 15 tags are all included. Add your own personal touch and upload.",
   },
 ];
 
@@ -65,25 +65,25 @@ export default function LandingPage() {
       {/* Hero */}
       <section className="mx-auto max-w-6xl px-4 pb-16 pt-16 text-center sm:pt-24">
         <div className="mx-auto mb-5 inline-flex items-center gap-2 rounded-full border border-neutral-700 px-4 py-1.5 text-xs text-neutral-300">
-          🎬 Indian YouTubers ke liye banaya gaya
+          🎬 Built for Indian YouTubers
         </div>
         <h1 className="mx-auto max-w-3xl text-4xl font-extrabold leading-tight sm:text-6xl">
-          Topic likho → poora YouTube script,{" "}
-          <span className="text-brand-500">30 seconds mein</span>
+          Enter a topic → get a full YouTube script in{" "}
+          <span className="text-brand-500">30 seconds</span>
         </h1>
         <p className="mx-auto mt-5 max-w-2xl text-lg text-neutral-300">
-          Hooks, timestamped script, titles, description, tags aur thumbnail text — English, Hindi,
-          Hinglish ya Gujarati mein. Ek click, poora upload kit ready.
+          Hooks, timestamped script, titles, description, tags and thumbnail text — in English or
+          Hindi. One click, and your complete upload kit is ready.
         </p>
         <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
           <Link href="/login" className="btn-primary w-full sm:w-auto">
-            2 free scripts try karo →
+            Try 2 free scripts →
           </Link>
           <Link href="/pricing" className="btn-ghost w-full sm:w-auto">
-            Pricing dekho
+            See pricing
           </Link>
         </div>
-        <p className="mt-4 text-xs text-neutral-500">Card nahi chahiye • 2 free generations</p>
+        <p className="mt-4 text-xs text-neutral-500">No card required • 2 free generations</p>
 
         {/* Sample output preview */}
         <div className="mx-auto mt-14 max-w-3xl">
@@ -94,8 +94,8 @@ export default function LandingPage() {
       {/* How it works */}
       <section className="border-t border-neutral-800 bg-neutral-900/30 py-16">
         <div className="mx-auto max-w-6xl px-4">
-          <h2 className="text-center text-3xl font-bold">Kaise kaam karta hai</h2>
-          <p className="mt-2 text-center text-neutral-400">Teen simple steps</p>
+          <h2 className="text-center text-3xl font-bold">How it works</h2>
+          <p className="mt-2 text-center text-neutral-400">Three simple steps</p>
           <div className="mt-10 grid gap-6 sm:grid-cols-3">
             {STEPS.map((s) => (
               <div key={s.n} className="card">
@@ -115,7 +115,7 @@ export default function LandingPage() {
         <div className="mx-auto max-w-6xl px-4">
           <h2 className="text-center text-3xl font-bold">Simple pricing</h2>
           <p className="mt-2 text-center text-neutral-400">
-            Credit khatam? Pack le lo. Koi monthly subscription nahi.
+            Out of credits? Grab a pack. No monthly subscription.
           </p>
           <div className="mt-10 grid gap-6 md:grid-cols-3">
             {PLAN_LIST.map((plan) => (
@@ -151,7 +151,7 @@ export default function LandingPage() {
       {/* FAQ */}
       <section className="border-t border-neutral-800 bg-neutral-900/30 py-16">
         <div className="mx-auto max-w-3xl px-4">
-          <h2 className="text-center text-3xl font-bold">Sawaal-jawaab</h2>
+          <h2 className="text-center text-3xl font-bold">Frequently asked questions</h2>
           <div className="mt-10 space-y-4">
             {FAQS.map((f) => (
               <details key={f.q} className="card group">
@@ -198,7 +198,7 @@ function SampleOutput() {
         <span className="h-3 w-3 rounded-full bg-red-500/70" />
         <span className="h-3 w-3 rounded-full bg-yellow-500/70" />
         <span className="h-3 w-3 rounded-full bg-green-500/70" />
-        <span className="ml-2">Sample output — Gujarati product review</span>
+        <span className="ml-2">Sample output — product review</span>
       </div>
       <div className="space-y-3 text-sm">
         <div className="rounded-lg border border-neutral-800 bg-neutral-950 p-3">
@@ -207,8 +207,8 @@ function SampleOutput() {
           </span>
           <span className="ml-2 text-xs uppercase text-neutral-500">Hook</span>
           <p className="mt-1 text-neutral-200">
-            &ldquo;₹500 no aa mixer 3 mahina thi vaapri rahyo chhu — ane aaje hu tamne saachi vaat
-            kahish...&rdquo;
+            &ldquo;I&apos;ve used this ₹500 mixer every day for 3 months — and today I&apos;ll tell
+            you the truth no review will...&rdquo;
           </p>
         </div>
         <div className="flex flex-wrap gap-2">
