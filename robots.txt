@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /admin
-
-# Apni live domain daalo (deploy ke baad):
-Sitemap: https://YOUR-DOMAIN.vercel.app/sitemap.xml
